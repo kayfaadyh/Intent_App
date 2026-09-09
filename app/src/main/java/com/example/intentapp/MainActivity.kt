@@ -34,6 +34,7 @@ class MainActivity : AppCompatActivity() {
             btnToSecondActivity.setOnClickListener {
                 val intentToSecondActivity =
                     Intent(this@MainActivity, SecondActivity::class.java)
+                intentToSecondActivity.putExtra(EXTRA_NAME, editName.text.toString())
                 startActivity(intentToSecondActivity)
             }
         }
