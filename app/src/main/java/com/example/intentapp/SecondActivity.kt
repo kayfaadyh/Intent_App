@@ -12,7 +12,7 @@ class SecondActivity : AppCompatActivity() {
 
     lateinit var binding: ActivitySecondBinding
 
-    private var launcher = registerForActivityResult(activity_result_contract.StartActivityForResult()) { result ->
+    private var launcher = registerForActivityResult(activityResultContracts.StartActivityForResult()) { result ->
         //memeriksa kode dari result
         if (result.resultCode == Activity.RESULT_OK) {
             //ambil data dari intent

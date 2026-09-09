@@ -12,7 +12,6 @@ class ThirdActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
 
         //inisialisasi binding
         binding = ActivityThirdBinding.inflate(layoutInflater)
@@ -24,7 +23,7 @@ class ThirdActivity : AppCompatActivity() {
             btnSavenAddress.setOnClickListener {
                 val resultIntent = Intent()
                 // Memasukkan alamat ke Intent
-                resultIntent.putExtra(EXTRA_ADDRESS, edtAddress.text.toString())
+                resultIntent.putExtra(EXTRA_ADDRESS, saveaddress.text.toString())
                 resultIntent.putExtra(EXTRA_NAME, name)
                 // Menetapkan result code dan data Intent
                 setResult(Activity.RESULT_OK, resultIntent)
