@@ -9,13 +9,17 @@
     android:gravity="center"
     tools:context=".SecondActivity">
 
-
-
     <TextView
         android:id="@+id/txt_name"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Second Activity"
         android:textAlignment="center"/>
+    <Button
+        android:id="@+id/btn_to_fill_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fill Address"
+        android:layout_marginHorizontal="16dp"/>
 
 </LinearLayout>
